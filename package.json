@@ -1,0 +1,14 @@
+{
+  "name": "chronos-backend",
+  "version": "1.0.0",
+  "description": "The notification engine for Chronos",
+  "main": "api/notify.js",
+  "scripts": {
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "firebase-admin": "^11.10.1",
+    "@sendgrid/mail": "^7.7.0",
+    "pusher": "^5.1.3"
+  }
+}
